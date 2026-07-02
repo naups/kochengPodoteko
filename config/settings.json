@@ -1,0 +1,44 @@
+{
+  "window": {
+    "width": 400,
+    "height": 500,
+    "opacity": 0.95,
+    "always_on_top": true,
+    "click_through": false,
+    "position": "center"
+  },
+  "timer": {
+    "work_duration": 25,
+    "short_break_duration": 5,
+    "long_break_duration": 15,
+    "long_break_interval": 4,
+    "auto_start_breaks": true,
+    "auto_start_work": false,
+    "tick_interval_ms": 1000
+  },
+  "cat": {
+    "api_url": "https://api.thecatapi.com/v1/images/search",
+    "api_key": "",
+    "fetch_on_start": true,
+    "pre_fetch_count": 2,
+    "cache_size": 10,
+    "remove_background": true,
+    "fallback_to_local": true,
+    "fit_style": "contain",
+    "chonky_mode": true,
+    "chonky_stretch": 1.15
+  },
+  "display": {
+    "timer_font_size": 24,
+    "timer_opacity": 180,
+    "show_session_label": true,
+    "show_cat": true,
+    "cat_animation": "fade",
+    "animation_duration_ms": 500
+  },
+  "notifications": {
+    "sound_enabled": true,
+    "sound_file": "",
+    "tray_notifications": true
+  }
+}

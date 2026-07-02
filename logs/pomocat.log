@@ -1,0 +1,452 @@
+2026-07-02 05:50:15,691 [INFO] __main__: ==================================================
+2026-07-02 05:50:15,692 [INFO] __main__: PomoCat starting...
+2026-07-02 05:50:15,692 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kocengPodoteko\config\settings.json
+2026-07-02 05:53:30,846 [INFO] __main__: ==================================================
+2026-07-02 05:53:30,847 [INFO] __main__: PomoCat starting...
+2026-07-02 05:53:30,848 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kocengPodoteko\config\settings.json
+2026-07-02 05:56:43,341 [INFO] __main__: ==================================================
+2026-07-02 05:56:43,341 [INFO] __main__: PomoCat starting...
+2026-07-02 05:56:43,342 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kocengPodoteko\config\settings.json
+2026-07-02 06:01:22,017 [INFO] __main__: ==================================================
+2026-07-02 06:01:22,018 [INFO] __main__: PomoCat starting...
+2026-07-02 06:01:22,019 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kocengPodoteko\config\settings.json
+2026-07-02 06:22:54,842 [INFO] __main__: ==================================================
+2026-07-02 06:22:54,842 [INFO] __main__: PomoCat starting...
+2026-07-02 06:22:54,843 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:22:54,876 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:22:54,899 [INFO] src.tray: Tray icon shown
+2026-07-02 06:22:54,899 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:22:55,439 [INFO] src.app: PomoCat started
+2026-07-02 06:22:55,941 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.2
+2026-07-02 06:22:57,542 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:22:58,398 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:23:00,317 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:25:41,035 [INFO] src.timer.engine: Starting Pomodoro: WORK (25 min)
+2026-07-02 06:25:51,786 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:26:00,440 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:26:00,459 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:26:35,803 [INFO] __main__: ==================================================
+2026-07-02 06:26:35,803 [INFO] __main__: PomoCat starting...
+2026-07-02 06:26:35,804 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:26:35,838 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:26:35,856 [INFO] src.tray: Tray icon shown
+2026-07-02 06:26:35,856 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:26:36,264 [INFO] src.app: PomoCat started
+2026-07-02 06:26:40,795 [WARNING] src.cats.fetcher: Cat API fetch failed: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-07-02 06:26:41,239 [WARNING] src.cats.fetcher: Failed to download https://placekitten.com/334/526: 521 Server Error: <none> for url: https://placekitten.com/334/526
+2026-07-02 06:26:41,239 [WARNING] src.cats.fetcher: All cat sources failed, generating placeholder: API: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-07-02 06:26:41,582 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:26:41,807 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:27:00,657 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.8
+2026-07-02 06:27:05,185 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:27:05,197 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:27:05,945 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:27:07,549 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:27:08,705 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:27:08,717 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:27:10,724 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:27:11,939 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.0
+2026-07-02 06:27:58,533 [INFO] __main__: ==================================================
+2026-07-02 06:27:58,533 [INFO] __main__: PomoCat starting...
+2026-07-02 06:27:58,534 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:27:58,574 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:27:58,592 [INFO] src.tray: Tray icon shown
+2026-07-02 06:27:58,592 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:27:59,021 [INFO] src.app: PomoCat started
+2026-07-02 06:27:59,604 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:28:00,783 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:28:01,190 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:28:02,002 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:28:09,718 [INFO] src.timer.engine: Starting Pomodoro: WORK (25 min)
+2026-07-02 06:28:11,798 [INFO] src.timer.engine: Paused WORK (1498s remaining)
+2026-07-02 06:28:12,919 [INFO] src.timer.engine: Resuming WORK (1498s remaining)
+2026-07-02 06:28:13,601 [INFO] src.timer.engine: Session change → SHORT_BREAK (5 min)
+2026-07-02 06:28:17,261 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.2
+2026-07-02 06:28:20,914 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:28:20,929 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:28:24,924 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:28:25,268 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 7.1
+2026-07-02 06:28:37,231 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:28:37,243 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:28:38,071 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:28:45,595 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 7.3
+2026-07-02 06:28:46,026 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:28:46,045 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:28:47,880 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:28:50,329 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.2
+2026-07-02 06:28:50,996 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:28:51,015 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:28:52,471 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:28:56,014 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:29:06,398 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:06,411 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:07,378 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:07,710 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 7.0
+2026-07-02 06:29:08,601 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:08,616 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:09,579 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:09,905 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.4
+2026-07-02 06:29:11,745 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:11,758 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:12,016 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:12,345 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:29:14,534 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:14,548 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:15,450 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:16,914 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.2
+2026-07-02 06:29:18,373 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:18,392 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:24,104 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:31,652 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:29:34,126 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:34,145 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:42,523 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:42,851 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.8
+2026-07-02 06:29:43,630 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:43,646 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:44,449 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:29:44,824 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.5
+2026-07-02 06:29:45,489 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:29:45,502 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:29:46,285 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:31:41,529 [INFO] __main__: ==================================================
+2026-07-02 06:31:41,529 [INFO] __main__: PomoCat starting...
+2026-07-02 06:31:41,530 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:31:41,883 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:31:41,900 [INFO] src.tray: Tray icon shown
+2026-07-02 06:31:41,900 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:31:42,287 [INFO] src.app: PomoCat started
+2026-07-02 06:31:42,850 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:31:43,960 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:31:44,808 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:33:14,561 [INFO] src.timer.engine: SHORT_BREAK completed!
+2026-07-02 06:33:14,580 [INFO] src.app: Session complete: SHORT_BREAK
+2026-07-02 06:33:14,580 [INFO] src.timer.engine: Session change → WORK (25 min)
+2026-07-02 06:33:35,251 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.8
+2026-07-02 06:33:35,570 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:33:35,584 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:33:36,313 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:33:39,270 [INFO] src.timer.engine: Session change → SHORT_BREAK (5 min)
+2026-07-02 06:33:42,318 [INFO] src.timer.engine: Paused SHORT_BREAK (297s remaining)
+2026-07-02 06:33:43,741 [INFO] src.timer.engine: Resuming SHORT_BREAK (297s remaining)
+2026-07-02 06:33:51,721 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.0
+2026-07-02 06:33:53,476 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:33:53,489 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:33:54,625 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:33:54,636 [INFO] src.timer.engine: Paused SHORT_BREAK (289s remaining)
+2026-07-02 06:34:03,218 [INFO] src.timer.engine: Resuming SHORT_BREAK (289s remaining)
+2026-07-02 06:34:11,860 [INFO] src.timer.engine: Paused SHORT_BREAK (291s remaining)
+2026-07-02 06:34:15,482 [INFO] src.timer.engine: Resuming SHORT_BREAK (291s remaining)
+2026-07-02 06:34:20,271 [INFO] src.timer.engine: Paused SHORT_BREAK (295s remaining)
+2026-07-02 06:34:33,168 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.0
+2026-07-02 06:34:33,504 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:34:33,517 [WARNING] src.cats.remover: rembg failed, using PIL fallback: Numba could not be imported.
+--------------------------------------------------------------------------------
+If you are seeing this message and are undertaking Numba development work, you may need to rebuild Numba.
+Please see the development set up guide:
+
+https://numba.readthedocs.io/en/stable/developer/contributing.html.
+
+--------------------------------------------------------------------------------
+If you are not working on Numba development, the original error was: 'cannot import name '_typeconv' from 'numba.core.typeconv' (C:\Users\Admin\miniconda3\Lib\site-packages\numba\core\typeconv\__init__.py)'.
+For help, please visit:
+
+https://numba.readthedocs.io/en/stable/user/faq.html#numba-could-not-be-imported
+
+2026-07-02 06:34:34,303 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:34:40,909 [INFO] __main__: ==================================================
+2026-07-02 06:34:40,910 [INFO] __main__: PomoCat starting...
+2026-07-02 06:34:40,910 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:34:41,359 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:34:41,389 [INFO] src.tray: Tray icon shown
+2026-07-02 06:34:41,389 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:34:41,898 [INFO] src.app: PomoCat started
+2026-07-02 06:34:44,014 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.8
+2026-07-02 06:35:06,933 [WARNING] src.cats.fetcher: Failed to download https://cdn2.thecatapi.com/images/oMrk721sl.png: HTTPSConnectionPool(host='cdn2.thecatapi.com', port=443): Read timed out.
+2026-07-02 06:35:07,690 [WARNING] src.cats.fetcher: Failed to download https://placekitten.com/489/463: 521 Server Error: <none> for url: https://placekitten.com/489/463
+2026-07-02 06:35:07,691 [WARNING] src.cats.fetcher: All cat sources failed, generating placeholder: 
+2026-07-02 06:35:08,019 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:36:17,289 [INFO] __main__: PomoCat exited with code 0
+2026-07-02 06:36:18,884 [INFO] __main__: PomoCat exited with code 0
+2026-07-02 06:41:53,166 [INFO] __main__: ==================================================
+2026-07-02 06:41:53,166 [INFO] __main__: PomoCat starting...
+2026-07-02 06:41:53,167 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:41:53,607 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:41:53,623 [INFO] src.tray: Tray icon shown
+2026-07-02 06:41:53,624 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:41:54,059 [INFO] src.app: PomoCat started
+2026-07-02 06:41:54,614 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.2
+2026-07-02 06:41:57,798 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:42:07,085 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 06:43:00,927 [INFO] __main__: ==================================================
+2026-07-02 06:43:00,927 [INFO] __main__: PomoCat starting...
+2026-07-02 06:43:00,928 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 06:43:01,292 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 06:43:01,308 [INFO] src.tray: Tray icon shown
+2026-07-02 06:43:01,308 [INFO] src.app: PomoCat application initialized
+2026-07-02 06:43:01,738 [INFO] src.app: PomoCat started
+2026-07-02 06:43:02,199 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 06:43:02,417 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 06:43:03,327 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 08:36:13,606 [INFO] __main__: ==================================================
+2026-07-02 08:36:13,606 [INFO] __main__: PomoCat starting...
+2026-07-02 08:36:13,607 [INFO] src.config.loader: Settings loaded successfully from C:\Users\Admin\Build\kochengPodoteko\config\settings.json
+2026-07-02 08:36:14,059 [INFO] src.window: Window created: 400x500, opacity=0.95, pos=center
+2026-07-02 08:36:14,074 [INFO] src.tray: Tray icon shown
+2026-07-02 08:36:14,074 [INFO] src.app: PomoCat application initialized
+2026-07-02 08:36:15,386 [INFO] src.app: PomoCat started
+2026-07-02 08:36:15,925 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.6
+2026-07-02 08:36:16,531 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 08:36:18,559 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 08:36:24,565 [INFO] src.timer.engine: Starting Pomodoro: WORK (25 min)
+2026-07-02 08:37:02,837 [INFO] src.cats.fetcher: Chonky mode: scored 10 cats, top score: 6.8
+2026-07-02 08:37:03,049 [INFO] src.cats.fetcher: Fetched 1 cat(s) from API
+2026-07-02 08:37:03,864 [INFO] src.overlay.widget: New cat displayed
+2026-07-02 08:37:47,786 [INFO] src.timer.engine: Paused WORK (1417s remaining)
+2026-07-02 08:37:53,301 [INFO] src.timer.engine: Resuming WORK (1417s remaining)
+2026-07-02 08:37:56,373 [INFO] src.timer.engine: Session change → SHORT_BREAK (5 min)
+2026-07-02 08:42:57,046 [INFO] src.timer.engine: SHORT_BREAK completed!
+2026-07-02 08:42:57,056 [INFO] src.app: Session complete: SHORT_BREAK
+2026-07-02 08:42:57,056 [INFO] src.timer.engine: Session change → WORK (25 min)
+2026-07-02 08:43:00,878 [INFO] src.timer.engine: Session change → SHORT_BREAK (5 min)
+2026-07-02 08:43:39,265 [INFO] __main__: PomoCat exited with code 0
